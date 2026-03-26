@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>8 de Março | Dia Internacional da Mulher</title>
+  <style>
+    :root {
+      --rosa-principal: #ff69b4;
+      --rosa-claro: #ffb6c1;
+      --rosa-escuro: #db2777;
+      --branco: #fff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #ffe4f3 0%, #ffb6c1 100%);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(to right, var(--rosa-escuro), var(--rosa-principal));
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: '♀';
+      font-size: 300px;
+      opacity: 0.1;
+      position: absolute;
+      top: -50px;
+      right: -50px;
+    }
+
+    h1 {
+      font-size: 3.5rem;
+      margin-bottom: 15px;
+      text-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .subtitle {
+      font-size: 1.5rem;
+      opacity: 0.95;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    .hero {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .hero img {
+      width: 180px;
+      filter: drop-shadow(0 10px 20px rgba(219, 39, 119, 0.3));
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+
+    .section {
+      background: white;
+      border-radius: 20px;
+      padding: 40px;
+      margin-bottom: 40px;
+      box-shadow: 0 10px 30px rgba(255, 105, 180, 0.15);
+    }
+
+    h2 {
+      color: var(--rosa-escuro);
+      margin-bottom: 25px;
+      text-align: center;
+      font-size: 2.2rem;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: #fff0f5;
+      padding: 30px;
+      border-radius: 15px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+      border: 2px solid #ffe4f3;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(255, 105, 180, 0.25);
+    }
+
+    .card h3 {
+      color: var(--rosa-escuro);
+      margin: 15px 0;
+    }
+
+    footer {
+      background: var(--rosa-escuro);
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+      margin-top: 60px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--rosa-principal);
+      color: white;
+      padding: 14px 32px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 20px;
+      transition: all 0.3s;
+    }
+
+    .btn:hover {
+      background: var(--rosa-escuro);
+      transform: scale(1.05);
+    }
+
+    .flowers {
+      text-align: center;
+      font-size: 3rem;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>8 de Março</h1>
+    <p class="subtitle">Dia Internacional da Mulher</p>
+    <div class="flowers">🌸 💖 🌷 💕 🌺</div>
+  </header>
+
+  <div class="container">
+
+    <div class="hero">
+      <img src="https://i.imgur.com/0zX8f2K.png" alt="Mulher empoderada">
+      <h2>Celebre a força, a beleza e a conquista de cada mulher!</h2>
+    </div>
+
+    <div class="section">
+      <h2>🌟 Por que celebramos?</h2>
+      <p style="text-align: center; font-size: 1.2rem;">
+        O Dia Internacional da Mulher é uma data para reconhecer as conquistas sociais, econômicas, culturais e políticas das mulheres ao longo da história. 
+        É também um dia de luta por igualdade de gênero e contra qualquer tipo de discriminação.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>💪 Mulheres que inspiram</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Malala Yousafzai</h3>
+          <p>Ativista pelos direitos das meninas à educação e mais jovem vencedora do Prêmio Nobel da Paz.</p>
+        </div>
+        <div class="card">
+          <h3>Marie Curie</h3>
+          <p>Primeira mulher a ganhar o Prêmio Nobel e única a ganhar em duas áreas diferentes da ciência.</p>
+        </div>
+        <div class="card">
+          <h3>Simone de Beauvoir</h3>
+          <p>Filósofa e escritora que revolucionou o pensamento sobre o papel da mulher na sociedade.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>💖 Mensagem especial</h2>
+      <p style="text-align: center; font-size: 1.3rem; line-height: 2;">
+        A cada mulher que luta, que sonha, que cuida, que constrói, que ri, que chora e que se levanta todos os dias:<br><br>
+        <strong>Você é importante. Você é poderosa. Você é suficiente.</strong>
+      </p>
+      <div style="text-align: center;">
+        <a href="#" class="btn">Compartilhar com uma mulher especial ❤️</a>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    <p><strong> Feliz Dia da Mulher! </strong></p>
+    <p>🌹 Que todos os dias sejam de respeito, igualdade e celebração 🌹</p>
+    <p style="margin-top: 20px; opacity: 0.8;">
+      Feito com muito carinho e rosa 💕
+    </p>
+  </footer>
+
+</body>
+</html>
